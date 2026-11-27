@@ -1,13 +1,5 @@
 #!/usr/bin/env python3
-"""Topic 7 - analysis of the OMNeT++ results.
-
-(Plot labels are in Slovene because they go into the report. Lines = theory,
-points with bars = simulation mean and 95 % confidence interval.)
-
-Run it from the OMNeT++ shell, after ./run_all.sh :
-    python3 analysis.py
-It reads results/*.sca and results/*.vec and writes figures/ and tables/.
-"""
+'''Topic 7 - analysis of the OMNeT++ results.'''
 from pathlib import Path
 
 import matplotlib
